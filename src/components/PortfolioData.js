@@ -16,7 +16,7 @@ export const DEV_SKILLS = [
 ];
 
 export const CREATOR_SKILLS = [
-  { group: "Edit Suite", items: ["Adobe Premiere Pro", "After Effects", "DaVinci Resolve"] },
+  { group: "Edit Suite", items: ["Adobe Premiere Pro", "CapCut Pc & Mobile", "DaVinci Resolve", "LightRoom", "Snapseed", "Picsart", "VN", "Canva",] },
   { group: "Output", items: ["YouTube Long-form", "Reels / Shorts", "Thumbnail Design"] },
   { group: "Craft", items: ["Colour Grading", "Pacing & Cuts", "Motion Graphics", "Story Structure"] },
 ];
@@ -51,6 +51,12 @@ export const PROJECTS = [
     tag: "Individual",
     desc: "Lightweight task manager with full CRUD operations and a responsive UI.",
     tech: ["JavaScript", "PHP"],
+  },
+  {
+    name: "Skill Matrix",
+    tag: "In Progress",
+    desc: "MERN-stack platform that analyses a user's existing skills through an interactive assessment, identifies gaps, and auto-generates a fully personalised learning roadmap with curated resources, milestones, and progress tracking.",
+    tech: ["React", "Node.js", "Express", "MongoDB", "REST API"],
   },
 ];
 

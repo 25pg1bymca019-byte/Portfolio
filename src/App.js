@@ -13,6 +13,8 @@ import { SECTIONS } from "./components/PortfolioData";
 export default function App() {
   const [active, setActive] = useState("hero");
   const [skillTab, setSkillTab] = useState("dev");
+  const [theme, setTheme] = useState("dark");
+  const toggleTheme = () => setTheme((t) => (t === "dark" ? "light" : "dark"));
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -37,8 +39,8 @@ export default function App() {
   };
 
   return (
-    <div className="reel-root">
-      <ScrubberNav active={active} onNavigate={scrollTo} />
+    <div className="reel-root" data-theme={theme}>
+      <ScrubberNav active={active} onNavigate={scrollTo} theme={theme} onToggleTheme={toggleTheme} />
       <HeroSection />
       <AboutSection />
       <SkillsSection skillTab={skillTab} onTabChange={setSkillTab} />

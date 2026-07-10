@@ -21,6 +21,21 @@ export default function ExtrasSection() {
             <h4>Python (Basic)</h4>
             <p>Certified via HackerRank.</p>
           </div>
+
+        </div>
+        <div className="extras-card">
+          <GraduationCap size={20} color="var(--dev)" />
+          <div>
+            <h4>Cloud Computing in AWS</h4>
+            <p>Certified via CertoMeter.</p>
+          </div>
+        </div>
+        <div className="extras-card">
+          <GraduationCap size={20} color="var(--dev)" />
+          <div>
+            <h4>SruJSShti 2026 National Level Hackathon</h4>
+            <p>Participated as a team lead in Mysuru on May 9-10, 2026.</p>
+          </div>
         </div>
       </div>
     </section>

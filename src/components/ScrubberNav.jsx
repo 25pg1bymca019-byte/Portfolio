@@ -1,7 +1,8 @@
 import React from "react";
+import { Sun, Moon } from "lucide-react";
 import { SECTIONS } from "./PortfolioData";
 
-export default function ScrubberNav({ active, onNavigate }) {
+export default function ScrubberNav({ active, onNavigate, theme, onToggleTheme }) {
   const activeIndex = SECTIONS.findIndex((s) => s.id === active);
 
   return (
@@ -21,6 +22,15 @@ export default function ScrubberNav({ active, onNavigate }) {
           </button>
         ))}
       </div>
+      <button
+        className="theme-toggle"
+        onClick={onToggleTheme}
+        aria-label="Toggle light/dark mode"
+        title={theme === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode"}
+      >
+        {theme === "dark" ? <Sun size={16} /> : <Moon size={16} />}
+        <span className="theme-label">{theme === "dark" ? "Light" : "Dark"}</span>
+      </button>
     </nav>
   );
 }
