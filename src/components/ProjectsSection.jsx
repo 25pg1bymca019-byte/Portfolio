@@ -10,10 +10,10 @@ export default function ProjectsSection() {
       <div className="project-grid">
         {PROJECTS.map((project) => {
           const isFeatured = project.name === "Skill Matrix";
-          const isInProgress = project.tag === "In Progress";
+          const isHackathon = project.tag === "Hackathon";
           return (
             <div key={project.name} className={`project-card${isFeatured ? " featured" : ""}`}>
-              <span className={`p-tag mono${isInProgress ? " in-progress" : ""}`}>
+              <span className={`p-tag mono${isHackathon ? " hackathon" : ""}`}>
                 {project.tag}
               </span>
               <h3>{project.name}</h3>

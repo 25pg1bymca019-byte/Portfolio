@@ -436,9 +436,10 @@ h2.section-title .num {
   text-transform: uppercase;
 }
 
-/* "In Progress" tag gets a teal/dev accent */
-.project-card .p-tag.in-progress {
-  color: var(--dev);
+/* "Hackathon" tag gets a gold accent */
+.project-card .p-tag.hackathon {
+  color: #f5c842;
+  letter-spacing: 0.14em;
 }
 
 .project-card h3 { margin: 0; font-size: 19px; font-weight: 600; }

@@ -54,7 +54,7 @@ export const PROJECTS = [
   },
   {
     name: "Skill Matrix",
-    tag: "In Progress",
+    tag: "Hackathon",
     desc: "MERN-stack platform that analyses a user's existing skills through an interactive assessment, identifies gaps, and auto-generates a fully personalised learning roadmap with curated resources, milestones, and progress tracking.",
     tech: ["React", "Node.js", "Express", "MongoDB", "REST API"],
   },
