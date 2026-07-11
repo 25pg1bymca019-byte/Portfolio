@@ -1,9 +1,12 @@
 import React from "react";
 import { Code2, Film } from "lucide-react";
+import { useReveal } from "../hooks/useReveal";
 
 export default function AboutSection() {
+  const [ref, revealed] = useReveal(0.15);
+
   return (
-    <section id="about">
+    <section id="about" ref={ref} className={`reveal-section ${revealed ? "revealed" : ""}`}>
       <h2 className="section-title">
         <span className="num mono">01</span>About
       </h2>

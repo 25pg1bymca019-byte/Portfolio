@@ -1,9 +1,12 @@
 import React from "react";
 import { EDUCATION } from "./PortfolioData";
+import { useReveal } from "../hooks/useReveal";
 
 export default function EducationSection() {
+  const [ref, revealed] = useReveal(0.1);
+
   return (
-    <section id="education">
+    <section id="education" ref={ref} className={`reveal-section ${revealed ? "revealed" : ""}`}>
       <h2 className="section-title">
         <span className="num mono">04</span>Education
       </h2>
